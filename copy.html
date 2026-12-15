@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>來店打卡分享文產生器 - 毛小孩咖啡店</title>
+  <title>來店打卡分享文產生器 - 毛小孩同樂咖啡店</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -215,10 +215,10 @@
       const food = document.getElementById('food').value;
       const mood = document.getElementById('mood').value.trim() || '環境超舒服，鮮食也吃得超開心！';
 
-      const text = `今天帶 ${petName} 來「毛小孩咖啡店」約會啦！🌿🐾\n` +
+      const text = `今天帶 ${petName} 來「毛小孩同樂咖啡店」約會啦！🌿🐾\n` +
                    `點了店裡招牌的「${food}」，${petName} 一口接一口吃光光～\n` +
                    `${mood}\n\n` +
-                   `#毛小孩咖啡店 #寵物友善咖啡廳 #毛孩鮮食 #寵物日常`;
+                   `#毛小孩同樂咖啡店 #寵物友善咖啡廳 #毛孩鮮食 #寵物日常`;
 
       document.getElementById('output').value = text;
       document.getElementById('copy-msg').textContent = '';
